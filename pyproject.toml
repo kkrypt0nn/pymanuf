@@ -1,6 +1,6 @@
 [project]
 name = "pymanuf"
-version = "2026.12.1"
+version = "2027.1.1"
 authors = [
   { name="Krypton", email="root@krypton.ninja" },
 ]
